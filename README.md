@@ -14,4 +14,4 @@ This project focuses on redesigning a car booking website with a user-friendly m
 - Simple user interface
 - Responsive mobile design
 
-Figma Design Link:
+Figma Design Link: https://www.figma.com/design/JNEk3gyB0uZQfPfGL8Dugq/Website-UI-ResSdesign?timeline=keyframe&node-id=27-4&t=W2kfobTq9BvY2WYT-0
