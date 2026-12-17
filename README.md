@@ -14,4 +14,4 @@ This project focuses on redesigning a car booking website with a user-friendly m
 - Simple user interface
 - Responsive mobile design
 
-**Designed Using:** Figma
+Figma Design Link:
